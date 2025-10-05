@@ -1,0 +1,6 @@
+guiding questions:
+
+- how does weather affect bike usage?
+- what is the total bike rides between specific periods?
+- what is the 2-week moving average? (7-day/30-day moving average?)
+- how can you make your visuals more dynamic and more user-friendly?
